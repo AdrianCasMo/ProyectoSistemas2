@@ -1,0 +1,25 @@
+# Caché en disco generada por el proxy
+cache/
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Entornos virtuales
+venv/
+env/
+.env
+
+# Logs
+*.log
+
+# Docker
+.docker/
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store

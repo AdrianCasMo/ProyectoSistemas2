@@ -1,0 +1,9 @@
+# Este proyecto usa únicamente la librería estándar de Python 3.
+# No se requieren instalaciones adicionales con pip.
+#
+# Módulos utilizados (incluidos en Python 3 por defecto):
+#   - socket
+#   - threading
+#   - hashlib
+#   - time
+#   - os
